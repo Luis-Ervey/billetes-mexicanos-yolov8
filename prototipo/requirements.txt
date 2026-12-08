@@ -1,0 +1,4 @@
+# Prototipo con voz (probado en macOS 26.6.2 con Python 3)
+ultralytics==8.4.220
+opencv-python
+pyttsx3

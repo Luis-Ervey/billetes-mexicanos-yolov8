@@ -1,0 +1,37 @@
+toma,hora,foto_cruda,foto_cajas,n_detectado,suprimidas,desglose,monto_anunciado,conf_min,aviso,ms,dispositivo,motor_voz,n_real,monto_real,n_correcto,monto_correcto,anuncio
+1,16:44:54,toma_001.jpg,toma_001_cajas.jpg,1,0,billete_20=1,20,0.893,0,133,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,20,1,1,Un billete de veinte pesos. Total: veinte pesos.
+2,16:45:15,toma_002.jpg,toma_002_cajas.jpg,1,0,billete_20=1,20,0.944,0,69,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,20,1,1,Un billete de veinte pesos. Total: veinte pesos.
+3,16:45:31,toma_003.jpg,toma_003_cajas.jpg,1,0,billete_20=1,20,0.926,0,71,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,20,1,1,Un billete de veinte pesos. Total: veinte pesos.
+4,16:46:06,toma_004.jpg,toma_004_cajas.jpg,1,0,billete_50=1,50,0.932,0,69,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,50,1,1,Un billete de cincuenta pesos. Total: cincuenta pesos.
+5,16:46:23,toma_005.jpg,toma_005_cajas.jpg,1,0,billete_50=1,50,0.865,0,72,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,50,1,1,Un billete de cincuenta pesos. Total: cincuenta pesos.
+6,16:46:40,toma_006.jpg,toma_006_cajas.jpg,1,0,billete_50=1,50,0.924,0,69,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,50,1,1,Un billete de cincuenta pesos. Total: cincuenta pesos.
+7,16:46:54,toma_007.jpg,toma_007_cajas.jpg,1,0,billete_100=1,100,0.934,0,67,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,100,1,1,Un billete de cien pesos. Total: cien pesos.
+8,16:47:05,toma_008.jpg,toma_008_cajas.jpg,1,0,billete_100=1,100,0.894,0,72,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,100,1,1,Un billete de cien pesos. Total: cien pesos.
+9,16:47:27,toma_009.jpg,toma_009_cajas.jpg,1,0,billete_100=1,100,0.932,0,70,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,100,1,1,Un billete de cien pesos. Total: cien pesos.
+10,16:47:52,toma_010.jpg,toma_010_cajas.jpg,1,0,billete_200=1,200,0.938,0,68,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,200,1,1,Un billete de doscientos pesos. Total: doscientos pesos.
+11,16:48:05,toma_011.jpg,toma_011_cajas.jpg,1,0,billete_200=1,200,0.942,0,82,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,200,1,1,Un billete de doscientos pesos. Total: doscientos pesos.
+12,16:48:17,toma_012.jpg,toma_012_cajas.jpg,1,0,billete_200=1,200,0.947,0,72,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,200,1,1,Un billete de doscientos pesos. Total: doscientos pesos.
+13,16:48:33,toma_013.jpg,toma_013_cajas.jpg,1,0,billete_500=1,500,0.892,0,68,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,500,1,1,Un billete de quinientos pesos. Total: quinientos pesos.
+14,16:48:44,toma_014.jpg,toma_014_cajas.jpg,1,0,billete_500=1,500,0.904,0,73,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,500,1,1,Un billete de quinientos pesos. Total: quinientos pesos.
+15,16:48:57,toma_015.jpg,toma_015_cajas.jpg,1,0,billete_500=1,500,0.909,0,66,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,500,1,1,Un billete de quinientos pesos. Total: quinientos pesos.
+16,16:49:19,toma_016.jpg,toma_016_cajas.jpg,1,0,billete_1000=1,1000,0.91,0,68,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,1000,1,1,Un billete de mil pesos. Total: mil pesos.
+17,16:49:32,toma_017.jpg,toma_017_cajas.jpg,1,0,billete_1000=1,1000,0.925,0,67,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,1000,1,1,Un billete de mil pesos. Total: mil pesos.
+18,16:49:47,toma_018.jpg,toma_018_cajas.jpg,1,0,billete_1000=1,1000,0.861,0,73,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,1000,1,1,Un billete de mil pesos. Total: mil pesos.
+19,16:50:30,toma_019.jpg,toma_019_cajas.jpg,2,0,billete_100=2,200,0.803,0,66,cpu,pyttsx3 · Eddy (Spanish (Mexico)),2,200,1,1,Dos billetes de cien pesos. Total: doscientos pesos.
+20,16:50:44,toma_020.jpg,toma_020_cajas.jpg,2,0,billete_100=2,200,0.84,0,69,cpu,pyttsx3 · Eddy (Spanish (Mexico)),2,200,1,1,Dos billetes de cien pesos. Total: doscientos pesos.
+21,16:50:57,toma_021.jpg,toma_021_cajas.jpg,2,0,billete_100=2,200,0.85,0,69,cpu,pyttsx3 · Eddy (Spanish (Mexico)),2,200,1,1,Dos billetes de cien pesos. Total: doscientos pesos.
+22,16:51:31,toma_022.jpg,toma_022_cajas.jpg,2,0,billete_500=1;billete_200=1,700,0.574,0,67,cpu,pyttsx3 · Eddy (Spanish (Mexico)),2,700,1,1,Un billete de quinientos pesos y un billete de doscientos pesos. Total: setecientos pesos.
+23,16:51:43,toma_023.jpg,toma_023_cajas.jpg,2,0,billete_500=1;billete_200=1,700,0.866,0,68,cpu,pyttsx3 · Eddy (Spanish (Mexico)),2,700,1,1,Un billete de quinientos pesos y un billete de doscientos pesos. Total: setecientos pesos.
+24,16:51:57,toma_024.jpg,toma_024_cajas.jpg,2,0,billete_500=1;billete_200=1,700,0.878,0,69,cpu,pyttsx3 · Eddy (Spanish (Mexico)),2,700,1,1,Un billete de quinientos pesos y un billete de doscientos pesos. Total: setecientos pesos.
+25,16:52:53,toma_025.jpg,toma_025_cajas.jpg,3,0,billete_100=1;billete_50=1;billete_20=1,170,0.431,1,72,cpu,pyttsx3 · Eddy (Spanish (Mexico)),3,170,1,1,"Un billete de cien pesos, un billete de cincuenta pesos y un billete de veinte pesos. Total: ciento setenta pesos. Algunas detecciones tienen poca certeza. Conviene repetir la toma."
+26,16:53:11,toma_026.jpg,toma_026_cajas.jpg,3,0,billete_100=1;billete_50=1;billete_20=1,170,0.754,0,71,cpu,pyttsx3 · Eddy (Spanish (Mexico)),3,170,1,1,"Un billete de cien pesos, un billete de cincuenta pesos y un billete de veinte pesos. Total: ciento setenta pesos."
+27,16:53:32,toma_027.jpg,toma_027_cajas.jpg,3,0,billete_100=1;billete_50=1;billete_20=1,170,0.873,0,66,cpu,pyttsx3 · Eddy (Spanish (Mexico)),3,170,1,1,"Un billete de cien pesos, un billete de cincuenta pesos y un billete de veinte pesos. Total: ciento setenta pesos."
+28,16:55:16,toma_028.jpg,toma_028_cajas.jpg,2,0,billete_200=1;billete_50=1,250,0.862,0,70,cpu,pyttsx3 · Eddy (Spanish (Mexico)),2,250,1,1,Un billete de doscientos pesos y un billete de cincuenta pesos. Total: doscientos cincuenta pesos.
+29,16:55:47,toma_029.jpg,toma_029_cajas.jpg,2,0,billete_200=1;billete_50=1,250,0.898,0,74,cpu,pyttsx3 · Eddy (Spanish (Mexico)),2,250,1,1,Un billete de doscientos pesos y un billete de cincuenta pesos. Total: doscientos cincuenta pesos.
+30,16:56:34,toma_030.jpg,toma_030_cajas.jpg,2,0,billete_200=1;billete_50=1,250,0.919,0,77,cpu,pyttsx3 · Eddy (Spanish (Mexico)),2,250,1,1,Un billete de doscientos pesos y un billete de cincuenta pesos. Total: doscientos cincuenta pesos.
+31,16:57:41,toma_031.jpg,toma_031_cajas.jpg,2,0,billete_500=1;billete_200=1,700,0.874,0,70,cpu,pyttsx3 · Eddy (Spanish (Mexico)),2,700,1,1,Un billete de quinientos pesos y un billete de doscientos pesos. Total: setecientos pesos.
+32,16:57:57,toma_032.jpg,toma_032_cajas.jpg,2,0,billete_500=1;billete_200=1,700,0.878,0,72,cpu,pyttsx3 · Eddy (Spanish (Mexico)),2,700,1,1,Un billete de quinientos pesos y un billete de doscientos pesos. Total: setecientos pesos.
+33,16:58:14,toma_033.jpg,toma_033_cajas.jpg,2,0,billete_500=1;billete_200=1,700,0.632,0,70,cpu,pyttsx3 · Eddy (Spanish (Mexico)),2,700,1,1,Un billete de quinientos pesos y un billete de doscientos pesos. Total: setecientos pesos.
+34,16:58:40,toma_034.jpg,toma_034_cajas.jpg,0,0,,0,,0,72,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,100,0,0,No detecté ningún billete. Intenta acercar la cámara o mejorar la iluminación.
+35,16:58:54,toma_035.jpg,toma_035_cajas.jpg,1,0,billete_100=1,100,0.7,0,76,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,100,1,1,Un billete de cien pesos. Total: cien pesos.
+36,16:59:15,toma_036.jpg,toma_036_cajas.jpg,1,0,billete_100=1,100,0.87,0,69,cpu,pyttsx3 · Eddy (Spanish (Mexico)),1,100,1,1,Un billete de cien pesos. Total: cien pesos.
